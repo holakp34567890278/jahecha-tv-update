@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkUrl": "https://raw.githubusercontent.com/holakp34567890278/jahecha-tv-update/main/jahecha-tv.apk",
   "forceUpdate": true,
-  "changelog": "Cambio de diseño para actualizar la app"
+  "changelog": "Nuevo diseño en barra superior, categorías con logo y recuadros de canales más grandes"
 }
